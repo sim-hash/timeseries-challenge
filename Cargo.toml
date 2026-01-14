@@ -1,0 +1,21 @@
+[package]
+name = "take-home-challenge"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.100"
+axum = "0.8.0"
+dotenvy = "0.15"
+serde_json = "1.0"
+
+calamine = { version = "0.32.0", features = ["chrono"] }
+chrono = { version = "0.4", features = ["serde"] }
+diesel = { version = "2.2", features = ["postgres", "chrono", "uuid", "r2d2"] }
+serde = { version = "1.0", features = ["derive"] }
+tokio = { version = "1.49.0", features = ["full"] }
+uuid = { version = "1.0", features = ["v4", "serde"] }
+
+[dev-dependencies]
+tower = { version = "0.5", features = ["util"] }
+http-body-util = "0.1"
